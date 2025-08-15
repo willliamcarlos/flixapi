@@ -1,0 +1,39 @@
+# Arquivos de banco de dados
+# O db.sqlite3 é o banco de dados padrão do Django em desenvolvimento.
+# É importante não versionar ele.
+db.sqlite3
+
+# Ambiente virtual
+# A pasta venv (virtual environment) deve ser ignorada, pois ela
+# contém as dependências do seu projeto, que podem ser
+# recriadas por outras pessoas usando o requirements.txt.
+venv/
+.venv/
+
+# Variáveis de ambiente
+# É comum usar arquivos .env para armazenar chaves secretas,
+# como a SECRET_KEY do Django. Eles nunca devem ser versionados.
+.env
+*.env
+
+# Arquivos de cache e de compilação
+# O Django e o Python geram arquivos .pyc e pastas __pycache__
+# para otimizar a execução do código. Eles não devem ser versionados.
+__pycache__/
+*.pyc
+
+# Arquivos estáticos e de mídia
+# Se você tiver arquivos estáticos e de mídia gerados,
+# como pastas 'static' ou 'media', eles devem ser ignorados.
+# Isso evita que arquivos grandes e não essenciais entrem no repositório.
+media/
+static/
+
+# Configurações do seu ambiente de desenvolvimento
+# Se você usa alguma ferramenta específica como PyCharm ou VS Code,
+# pode haver arquivos de configuração que não devem ser compartilhados.
+# Exemplo para VS Code:
+.vscode/
+
+# Exemplo para PyCharm:
+.idea/
